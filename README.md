@@ -72,8 +72,8 @@ Optional: publish it with **GitHub Pages** (Settings, then Pages, then deploy fr
      the link here:
 
 Kaksha - Online Learning Platform | Documentation
-67 `https://<your-username>.github.io/<repository-name>/`
-68
-69 ## Notes
-70
-71 All course names, prices, learner names and statistics are sample content created for this student project.
+`https://<your-username>.github.io/<repository-name>/`
+
+## Notes
+
+All course names, prices, learner names and statistics are sample content created for this student project.
