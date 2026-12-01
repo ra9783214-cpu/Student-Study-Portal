@@ -1,7 +1,6 @@
 # Student-Study-Portal
 An interactive learning website where students can study their complete syllabus in one place, with a simple, clean and user-friendly interface built using HTML, CSS, and JavaScript.
 
-Kaksha - Online Learning Platform | Documentation
  # Kaksha – Online Learning Platform
 
  **Theme:** Online Learning Platform (Web Dev I Lab – Assignment 5, Capstone: Responsive Website Project)
